@@ -98,7 +98,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 - Họ và tên: Hà Phan Đại Dương
 - Mã học viên: 2A202604119
-- Lớp: K5 · Track 1
+- Lớp: Track 1
 - Bài đã chọn: B · Harbor Docs
 
 | Trạm | Ở đâu |
