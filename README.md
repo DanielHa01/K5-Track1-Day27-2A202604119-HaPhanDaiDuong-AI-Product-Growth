@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Hà Phan Đại Dương
+- Mã học viên: 2A202604119
+- Lớp: K5 · Track 1
+- Bài đã chọn: B · Harbor Docs
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Độ trễ giá trị đầu tiên lớn nhất hiện 67 ngày, ĐỎ vì vượt 42 ngày.
+- Luật chạy đầu tiên: Luật 1 được ưu tiên: 3/6 pilot quá 42 ngày; tôi dừng pilot mới 7 ngày và hỗ trợ P6 dùng biên bản thật.
+- Tôi sẽ KHÔNG: Giảm giá để bù cho việc khách chưa nhận giá trị, dù có 3/6 pilot chậm quá 42 ngày.

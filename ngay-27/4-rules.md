@@ -9,41 +9,46 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số v
 - Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
 - Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+## Luật 1 · L1 ⏹
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+- NẾU: L1 > 42 ngày.
+- TRONG: Nhóm 6 pilot ký gần nhất tại ngày chốt số.
+- VÀ: Có ít nhất 5 pilot và ít nhất 2 pilot đã chờ quá 42 ngày.
+- THÌ: Dừng nhận pilot mới 7 ngày; CS cùng P6 đưa một biên bản thật vào buổi giao ban kế tiếp.
+- KHÔNG THÌ: Không giảm giá để bù cho việc khách chưa nhận được giá trị.
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 2 · O1 ⏹
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+- NẾU: O1 > 16,4 giờ/khách.
+- TRONG: 1 khách vừa bàn giao trong 30 ngày.
+- VÀ: Timesheet đã ghi đủ giờ của khách đó.
+- THÌ: Dừng nhận tùy biến riêng mới; Tech lead chuẩn hóa bước cài đặt tốn giờ nhất trong tuần tới.
+- KHÔNG THÌ: Không làm miễn phí thêm phần tích hợp để cứu hợp đồng.
 
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · O2
+
+- NẾU: O2 > 22.083,33đ/ghế dùng/tháng theo trần chưa làm tròn.
+- TRONG: 2 cửa sổ 7 ngày liên tiếp.
+- VÀ: Mỗi cửa sổ có ít nhất 20 ghế dùng thật và đủ log tính tiền.
+- THÌ: Giới hạn retry còn 1 lần; Tech lead thử mô hình rẻ hơn trên 10 biên bản mẫu đã ẩn danh trước khi áp dụng.
+- KHÔNG THÌ: Không bỏ chi phí retry khỏi báo cáo hoặc hạ chất lượng để hạ giá.
+
+## Luật 4 · O4
+
+- NẾU: O4 > 14 tuần.
+- TRONG: 3 hợp đồng trả tiền ký gần nhất.
+- VÀ: Có đủ ngày mở cơ hội và ngày ký của cả 3 hợp đồng.
+- THÌ: Gửi bộ hồ sơ an toàn chuẩn và chốt lịch duyệt với 3 cơ hội lâu nhất trong CRM vào tuần tới.
+- KHÔNG THÌ: Không giảm giá để ép phòng mua hàng ký sớm.
+
+## Luật 5 · G2 ⏹
+
+- NẾU: G2 > 12 tháng.
+- TRONG: Nhóm hợp đồng mới trong 1 tháng.
+- VÀ: Có ít nhất 1 hợp đồng trả tiền có số ghế xác định.
+- THÌ: Dừng báo giá mới dưới 44 ghế ở cấu trúc chi phí cũ; thử giảm công triển khai cho K2 trong tuần tới.
+- KHÔNG THÌ: Không giảm giá hoặc tự đổi điều khoản hợp đồng đã ký.
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi rút ngắn L1, O1 không được vượt 16,4 giờ/khách; vượt thì không tính là cải thiện. Khi giảm O2, 10 biên bản kiểm thử phải không có lỗi sai quyết định hoặc người phụ trách.
